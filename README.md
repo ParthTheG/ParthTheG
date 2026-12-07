@@ -1,7 +1,7 @@
 # Hi, I am Parth Goel!
 
 ## About Me
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+- B.Tech EEE Student at BPIT, Delhi (Batch 2026–30)
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
 - Interested in: Full-Stack Development / AI-ML
 
